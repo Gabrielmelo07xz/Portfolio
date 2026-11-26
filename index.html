@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Profissional | Estudante de Análise e Desenvolvimento de Sistemas</title>
+    <meta name="description" content="Portfólio profissional de Gabriel Vinicius, Desenvolvedor Front-End e UI/UX Designer">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="main.js" defer></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#A5D8FF",
+                        secondary: "#7CC5FF",
+                        accent: "#5AB5FF"
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(
+                135deg,
+                #1C1A1A 0%,
+                #252222 60%,
+                #A5D8FF 100%
+            );
+        }
+
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-[#1C1A1A]">
+
+    <!-- ===================================================
+         Header / Navegação
+    =================================================== -->
+    <header class="bg-[#2A2727] shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-primary">
+                    <a href="#">Gabriel <span class="text-secondary">Vinicius</span></a>
+                </div>
+
+                <!-- Botão do menu mobile -->
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-300 hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-200 hover:text-primary font-medium">Início</a>
+                    <a href="#about" class="text-gray-200 hover:text-primary font-medium">Sobre Mim</a>
+                    <a href="#technologies" class="text-gray-200 hover:text-primary font-medium">Tecnologias</a>
+                    <a href="#certificates" class="text-gray-200 hover:text-primary font-medium">Certificados</a>
+                    <a href="#projects" class="text-gray-200 hover:text-primary font-medium">Projetos</a>
+                    <a href="#contact" class="text-gray-200 hover:text-primary font-medium">Contato</a>
+                </div>
+            </div>
+
+            <!-- Menu Mobile -->
+            <div id="mobile-menu" class="md:hidden hidden mt-4">
+                <div class="flex flex-col space-y-3">
+                    <a href="#home" class="text-gray-200 hover:text-primary font-medium">Início</a>
+                    <a href="#about" class="text-gray-200 hover:text-primary font-medium">Sobre Mim</a>
+                    <a href="#technologies" class="text-gray-200 hover:text-primary font-medium">Tecnologias</a>
+                    <a href="#certificates" class="text-gray-200 hover:text-primary font-medium">Certificados</a>
+                    <a href="#projects" class="text-gray-200 hover:text-primary font-medium">Projetos</a>
+                    <a href="#contact" class="text-gray-200 hover:text-primary font-medium">Contato</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ===================================================
+         Hero
+    =================================================== -->
+    <section id="home" class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl font-bold mb-4">Desenvolvedor Front-End</h1>
+                    <h2 class="text-2xl md:text-3xl font-bold mb-4">UI/UX Design</h2>
+                    <p class="text-xl mb-8">Transformo ideias em interfaces modernas, intuitivas e responsivas, unindo design e desenvolvimento para criar experiências digitais de qualidade.</p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="bg-[#2A2727] text-primary px-6 py-3 rounded-lg font-medium hover:bg-[#333030] transition duration-300">Entre em Contato</a>
+                        <a href="#certificates" class="border-2 border-white text-white px-6 py-3 rounded-lg font-medium hover:bg-[#2A2727] hover:text-primary transition duration-300">Ver Certificados</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <img src="img/perfil.png" alt="Gabriel Vinicius" class="rounded-full border-4 border-white shadow-xl w-64 h-64 md:w-80 md:h-80 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================
+         Sobre Mim
+    =================================================== -->
+    <section id="about" class="py-16 bg-[#2A2727]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">Sobre Mim</h2>
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                    <img src="img/logo.png" alt="Gabriel Vinicius" class="rounded-lg shadow-md w-full max-w-md">
+                </div>
+                <div class="md:w-2/3 md:pl-12">
+                    <h3 class="text-2xl font-semibold mb-4 text-white">Estudante e Desenvolvedor Front-End</h3>
+                    <p class="text-gray-300 mb-4">Sou Gabriel Vinicius, estudante do curso Técnico em Análise e Desenvolvimento de Sistemas pelo Mediotec Paulista. Tenho interesse em desenvolvimento web e design de interfaces, buscando sempre aprender novas tecnologias e aprimorar minhas habilidades.</p>
+                    <p class="text-gray-300 mb-4">Desenvolvo interfaces web utilizando HTML, CSS, JavaScript e outras tecnologias do ecossistema Front-End. Também aplico conceitos de UI/UX Design para criar soluções funcionais e visualmente agradáveis.</p>
+                    <p class="text-gray-300 mb-6">Atualmente, busco oportunidades de estágio ou posições júnior para aplicar meus conhecimentos e evoluir profissionalmente na área de tecnologia.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================
+         Tecnologias
+    =================================================== -->
+    <section id="technologies" class="py-16 bg-[#1C1A1A]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">Tecnologias</h2>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-6">
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fab fa-html5"></i></div>
+                    <h4 class="font-semibold text-white">HTML5</h4>
+                </div>
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fab fa-css3-alt"></i></div>
+                    <h4 class="font-semibold text-white">CSS3</h4>
+                </div>
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fab fa-js"></i></div>
+                    <h4 class="font-semibold text-white">JavaScript</h4>
+                </div>
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fab fa-python"></i></div>
+                    <h4 class="font-semibold text-white">Python</h4>
+                </div>
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fas fa-database"></i></div>
+                    <h4 class="font-semibold text-white">SQL</h4>
+                </div>
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fas fa-database"></i></div>
+                    <h4 class="font-semibold text-white">MySQL</h4>
+                </div>
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fas fa-database"></i></div>
+                    <h4 class="font-semibold text-white">SQLite</h4>
+                </div>
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fab fa-git-alt"></i></div>
+                    <h4 class="font-semibold text-white">Git</h4>
+                </div>
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fab fa-github"></i></div>
+                    <h4 class="font-semibold text-white">GitHub</h4>
+                </div>
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fab fa-figma"></i></div>
+                    <h4 class="font-semibold text-white">Figma</h4>
+                </div>
+                <div class="bg-[#2A2727] p-6 rounded-lg shadow-sm text-center card-hover transition duration-300">
+                    <div class="text-primary text-4xl mb-3"><i class="fas fa-code"></i></div>
+                    <h4 class="font-semibold text-white">VS Code</h4>
+                </div>
+                <!-- Adicione ou remova cards de tecnologia aqui -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================
+         Certificados
+    =================================================== -->
+    <section id="certificates" class="py-16 bg-[#2A2727]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">Certificados</h2>
+
+            <div id="certificates-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Certificado 1 -->
+                <div class="cert-card bg-[#1C1A1A] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openCertModal('certificados/defesa-de-rede.png')">
+                    <img src="certificados/defesa-de-rede.png" alt="Certificado - Defesa de Rede" class="w-full h-56 object-cover object-top">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white text-sm">Defesa de Rede</h3>
+                        <p class="text-gray-400 text-xs mt-1">ICT SENAC/PE · Cisco Networking Academy · Mar 2025</p>
+                    </div>
+                </div>
+
+                <!-- Certificado 2 -->
+                <div class="cert-card bg-[#1C1A1A] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openCertModal('certificados/exame-trilha-tecnico-em-redes.png')">
+                    <img src="certificados/exame-trilha-tecnico-em-redes.png" alt="Certificado - Exame da Trilha de Técnico em Redes" class="w-full h-56 object-cover object-top">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white text-sm">Exame da Trilha de Técnico em Redes</h3>
+                        <p class="text-gray-400 text-xs mt-1">Cisco do Brasil · Cisco Networking Academy · Abr 2025</p>
+                    </div>
+                </div>
+
+                <!-- Certificado 3 -->
+                <div class="cert-card bg-[#1C1A1A] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openCertModal('certificados/gerenciamento-ameacas-ciberneticas.png')">
+                    <img src="certificados/gerenciamento-ameacas-ciberneticas.png" alt="Certificado - Gerenciamento de Ameaças Cibernéticas" class="w-full h-56 object-cover object-top">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white text-sm">Gerenciamento de Ameaças Cibernéticas</h3>
+                        <p class="text-gray-400 text-xs mt-1">ICT SENAC/PE · Cisco Networking Academy · Set 2025</p>
+                    </div>
+                </div>
+
+                <!-- Certificado 4 -->
+                <div class="cert-card bg-[#1C1A1A] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openCertModal('certificados/introducao-ciberseguranca.png')">
+                    <img src="certificados/introducao-ciberseguranca.png" alt="Certificado - Introdução à Cibersegurança" class="w-full h-56 object-cover object-top">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white text-sm">Introdução à Cibersegurança</h3>
+                        <p class="text-gray-400 text-xs mt-1">Senac-PE CIT · Cisco Networking Academy · Mar 2026</p>
+                    </div>
+                </div>
+
+                <!-- Certificado 5 -->
+                <div class="cert-card bg-[#1C1A1A] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openCertModal('certificados/cultura-digital.png')">
+                    <img src="certificados/cultura-digital.png" alt="Certificado - Cultura Digital" class="w-full h-56 object-cover object-top">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white text-sm">Cultura Digital</h3>
+                        <p class="text-gray-400 text-xs mt-1">Fundação Bradesco · Escola Virtual · Fev 2026</p>
+                    </div>
+                </div>
+
+                <!-- Certificado 6 -->
+                <div class="cert-card bg-[#1C1A1A] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openCertModal('certificados/crie-site-html-css-js.png')">
+                    <img src="certificados/crie-site-html-css-js.png" alt="Certificado - Crie um Site Simples usando HTML, CSS e JavaScript" class="w-full h-56 object-cover object-top">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white text-sm">Crie um Site Simples usando HTML, CSS e JavaScript</h3>
+                        <p class="text-gray-400 text-xs mt-1">Fundação Bradesco · Escola Virtual · Mar 2026</p>
+                    </div>
+                </div>
+
+                <!-- Certificado 7 (oculto até clicar em "Ver Mais") -->
+                <div class="cert-card cert-extra hidden bg-[#1C1A1A] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openCertModal('certificados/educacao-financeira.png')">
+                    <img src="certificados/educacao-financeira.png" alt="Certificado - Educação Financeira" class="w-full h-56 object-cover object-top">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white text-sm">Educação Financeira</h3>
+                        <p class="text-gray-400 text-xs mt-1">Fundação Bradesco · Escola Virtual · Mar 2026</p>
+                    </div>
+                </div>
+
+                <!-- Certificado 8 (oculto até clicar em "Ver Mais") -->
+                <div class="cert-card cert-extra hidden bg-[#1C1A1A] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openCertModal('certificados/fundamentos-ti.png')">
+                    <img src="certificados/fundamentos-ti.png" alt="Certificado - Fundamentos de TI: Hardware e Software" class="w-full h-56 object-cover object-top">
+                    <div class="p-4">
+                        <h3 class="font-semibold text-white text-sm">Fundamentos de TI: Hardware e Software</h3>
+                        <p class="text-gray-400 text-xs mt-1">Fundação Bradesco · Escola Virtual · Mar 2026</p>
+                    </div>
+                </div>
+                <!-- Para adicionar um novo certificado: copie um bloco acima, troque a imagem e os textos.
+                     Se quiser que ele comece escondido (atrás do "Ver Mais"), adicione a classe "cert-extra hidden" -->
+            </div>
+
+            <div class="text-center mt-10">
+                <button id="cert-toggle-btn" onclick="toggleCerts()" class="inline-block bg-primary text-[#1C1A1A] px-6 py-3 rounded-lg font-medium hover:bg-secondary transition duration-300">
+                    Ver Mais
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Certificado -->
+    <div id="cert-modal" class="fixed inset-0 z-[999] hidden items-center justify-center bg-black bg-opacity-80 p-4" onclick="closeCertModal(event)">
+        <div class="relative max-w-3xl w-full">
+            <button onclick="closeCertModal(event)" class="absolute -top-10 right-0 text-white text-3xl leading-none hover:text-primary transition duration-300">
+                <i class="fas fa-times"></i>
+            </button>
+            <img id="cert-modal-img" src="" alt="Certificado ampliado" class="w-full rounded-lg shadow-2xl border-8 border-white">
+        </div>
+    </div>
+
+    <!-- ===================================================
+         Projetos
+    =================================================== -->
+    <section id="projects" class="py-16 bg-[#1C1A1A]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">Projetos</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="bg-[#2A2727] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openProjectModal(0)">
+                    <img src="projetos/tela-login.png" alt="Tela de Login" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Tela de Login</h3>
+                        <p class="text-gray-300 mb-4">Tela de login responsiva, com campos de e-mail e senha, opção de lembrar senha, recuperação de senha e link para cadastro.</p>
+                        <span class="text-primary font-medium hover:underline text-sm">Ver detalhes →</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="bg-[#2A2727] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openProjectModal(1)">
+                    <img src="projetos/conversor-brl-usd.png" alt="Conversor BRL/USD" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Conversor BRL/USD</h3>
+                        <p class="text-gray-300 mb-4">Conversor que transforma valores entre Real (BRL) e Dólar (USD), com interface simples e responsiva.</p>
+                        <span class="text-primary font-medium hover:underline text-sm">Ver detalhes →</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="bg-[#2A2727] rounded-lg overflow-hidden shadow-md transition duration-300 card-hover cursor-pointer" onclick="openProjectModal(2)">
+                    <img src="projetos/gta-vi-capa.png" alt="GTA VI - Landing Page" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">GTA VI - Landing Page</h3>
+                        <p class="text-gray-300 mb-4">Página de pré-venda para o jogo GTA VI, com vídeo de fundo, seções sobre o jogo e cards de compra para PS5 e Xbox Series X|S.</p>
+                        <span class="text-primary font-medium hover:underline text-sm">Ver detalhes →</span>
+                    </div>
+                </div>
+                <!-- Para adicionar um projeto: copie um bloco acima, ajuste o onclick="openProjectModal(N)" pro próximo número,
+                     E adicione um novo objeto no array "projectsData" (em main.js) na mesma posição N.
+                     Se quiser que ele comece escondido (atrás do "Ver Mais"), adicione a classe "project-extra hidden" -->
+            </div>
+
+            <div class="text-center mt-10">
+                <button id="project-toggle-btn" onclick="toggleProjects()" class="inline-block bg-primary text-[#1C1A1A] px-6 py-3 rounded-lg font-medium hover:bg-secondary transition duration-300">
+                    Ver Mais
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal de Projeto -->
+    <div id="project-modal" class="fixed inset-0 z-[999] hidden items-center justify-center bg-black bg-opacity-80 p-4" onclick="closeProjectModal(event)">
+        <div class="relative max-w-2xl w-full bg-[#2A2727] rounded-lg overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <button onclick="closeProjectModal(event)" class="absolute top-3 right-3 text-white text-2xl leading-none hover:text-primary transition duration-300 z-10">
+                <i class="fas fa-times"></i>
+            </button>
+            <img id="project-modal-img" src="" alt="" class="w-full h-64 object-cover">
+            <div class="p-6">
+                <h3 id="project-modal-title" class="text-2xl font-bold text-white mb-2"></h3>
+                <p id="project-modal-desc" class="text-gray-300 mb-4"></p>
+                <div id="project-modal-tags" class="flex flex-wrap gap-2 mb-6"></div>
+                <div class="flex flex-wrap gap-4">
+                    <a id="project-modal-demo" href="#" target="_blank" rel="noopener noreferrer" class="bg-primary text-[#1C1A1A] px-5 py-2 rounded-lg font-medium hover:bg-secondary transition duration-300">
+                        <i class="fas fa-external-link-alt mr-2"></i>Live Demo
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================
+         Contato
+    =================================================== -->
+    <section id="contact" class="py-16 bg-[#2A2727]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center mb-12 text-white">Contato</h2>
+
+            <div class="flex flex-col md:flex-row">
+                <div class="md:w-1/2 mb-10 md:mb-0 md:pr-8">
+                    <h3 class="text-2xl font-semibold mb-6 text-white">Entre em Contato</h3>
+                    <p class="text-gray-300 mb-8">Estou disponível para projetos inovadores.</p>
+
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <div class="text-primary text-xl mt-1 mr-4">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-white">Email</h4>
+                                <p class="text-gray-300">itsgabriel.mello@gmail.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="text-primary text-xl mt-1 mr-4">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-white">Telefone</h4>
+                                <p class="text-gray-300">+55 (81) 99533-2509</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="text-primary text-xl mt-1 mr-4">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-white">Localização</h4>
+                                <p class="text-gray-300">Pernambuco, Brasil</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8">
+                        <h4 class="font-medium text-white mb-4">Redes Sociais</h4>
+                        <div class="flex space-x-4">
+                            <a href="https://www.linkedin.com/in/gabrielvinicius-demelo/" target="_blank" rel="noopener noreferrer" class="bg-[#333030] text-gray-200 hover:bg-primary hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://github.com/Gabrielmelo07xz" target="_blank" rel="noopener noreferrer" class="bg-[#333030] text-gray-200 hover:bg-primary hover:text-white w-10 h-10 rounded-full flex items-center justify-center transition duration-300">
+                                <i class="fab fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:w-1/2">
+                    <form id="contact-form" class="bg-[#1C1A1A] p-8 rounded-lg">
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-200 font-medium mb-2">Nome</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                        </div>
+
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-200 font-medium mb-2">Email</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                        </div>
+
+                        <div class="mb-6">
+                            <label for="subject" class="block text-gray-200 font-medium mb-2">Assunto</label>
+                            <input type="text" id="subject" name="subject" class="w-full px-4 py-2 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" required>
+                        </div>
+
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-200 font-medium mb-2">Mensagem</label>
+                            <textarea id="message" name="message" rows="5" class="w-full px-4 py-2 border border-gray-700 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent" required></textarea>
+                        </div>
+
+                        <button type="submit" id="contact-submit-btn" class="w-full bg-primary text-[#1C1A1A] py-3 px-6 rounded-lg font-medium hover:bg-secondary transition duration-300">
+                            Enviar Mensagem
+                        </button>
+
+                        <p id="contact-status" class="mt-4 text-sm text-center hidden"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================
+         Footer
+    =================================================== -->
+    <footer class="bg-[#141414] text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 mb-4 md:mb-0">© 2026 Gabriel Vinicius. Todos os direitos reservados.</p>
+
+                <div class="flex space-x-6">
+                    <a href="https://www.linkedin.com/in/gabrielvinicius-demelo/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/Gabrielmelo07xz" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-white transition duration-300">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Voltar ao Topo -->
+    <button id="back-to-top" class="fixed bottom-8 right-8 bg-primary text-[#1C1A1A] w-12 h-12 rounded-full shadow-lg flex items-center justify-center hidden">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+</body>
+</html>
